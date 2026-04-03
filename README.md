@@ -16,7 +16,7 @@ Praticar a criação de menus interativos, explorando animações, posicionament
 ---
 
 ## 🌐 Visualizar projeto
-
+https://liadaine.github.io/animated-sidebar-menu/
 
 ---
 
